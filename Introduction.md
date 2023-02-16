@@ -1,3 +1,0 @@
-This guide will show the creation of geometry tools for game development using Houdini and Unreal. This will mainly cover the creation of Houdini Digital Assets (HDAs) to be used in either Houdini or Houdini Engine for Unreal. Each VEX snippet will show the issue that I encountered during production and how it was solved. There are different ways to solve each problem and these are just the ways that worked in production at that time. 
-
-The HDAs that are created use existing geometry and not procedural geometry. These tools are for 3D Art, Level Art or the Lighting department. It will also discuss the process used for developing an HDA during production. 
